@@ -20,8 +20,8 @@
   "fx_vnd_usd": 3.84e-05,
   "fx_idr_usd": 5.43e-05,
   "_meta": {
-    "updated": "2026-12-06T14:46:43.107281+00:00",
-    "updated_unix": 1796568403,
+    "updated": "2026-12-06T23:41:19.535992+00:00",
+    "updated_unix": 1796600479,
     "sources": [
       "ExchangeRate-API (FX)"
     ],

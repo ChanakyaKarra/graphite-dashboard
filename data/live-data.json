@@ -11,17 +11,17 @@
   "elec_korea": 0.099,
   "cpc_china": 417.8,
   "needle_coke_china": 691.8,
-  "fx_eur_usd": 1.0679,
-  "fx_cny_usd": 0.1494,
+  "fx_eur_usd": 1.0651,
+  "fx_cny_usd": 0.1497,
   "fx_inr_usd": 0.0107,
   "fx_jpy_usd": 0.00615,
-  "fx_gbp_usd": 1.2774,
+  "fx_gbp_usd": 1.276,
   "fx_krw_usd": 0.00075,
   "fx_vnd_usd": 3.85e-05,
-  "fx_idr_usd": 5.42e-05,
+  "fx_idr_usd": 5.41e-05,
   "_meta": {
-    "updated": "2026-12-29T22:54:15.914368+00:00",
-    "updated_unix": 1798584855,
+    "updated": "2026-12-30T03:55:31.190995+00:00",
+    "updated_unix": 1798602931,
     "sources": [
       "ExchangeRate-API (FX)"
     ],
